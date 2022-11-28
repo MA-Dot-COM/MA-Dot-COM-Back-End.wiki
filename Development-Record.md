@@ -1,10 +1,38 @@
 # SORHIVE Project(공간으로 소통하는 SNS)
 # Weekly record(Week1 ~ Week4)
 
-> Week1
+<details>
+<summary>Week1</summary>
+<div markdown="1">
 
-> Week2
+안녕
 
-> Week3
+</div>
+</details>
 
-> Week4
+<details>
+<summary>Week2</summary>
+<div markdown="1">
+
+안녕
+
+</div>
+</details>
+
+<details>
+<summary>Week3</summary>
+<div markdown="1">
+
+안녕
+
+</div>
+</details>
+
+<details>
+<summary>Week4</summary>
+<div markdown="1">
+
+안녕
+
+</div>
+</details>
